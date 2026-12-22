@@ -1,0 +1,5 @@
+data/
+output_parquet/
+*.csv
+*.parquet
+.ipynb_checkpoints/
